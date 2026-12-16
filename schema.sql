@@ -5,7 +5,7 @@ USE skillnest;
 CREATE TABLE categories (
     id INT PRIMARY KEY AUTO_INCREMENT,
     nom VARCHAR(100) NOT NULL UNIQUE,
-    description TEXT,
+    description_ TEXT,
     date_creation DATE NOT NULL DEFAULT (CURRENT_DATE)
 );
 
