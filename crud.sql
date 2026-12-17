@@ -12,25 +12,29 @@ USE skillnest;
 
 -- US 11
 
--- SELECT id, titre, nbr_inscrits FROM courses WHERE id = 1;
+
 
 -- UPDATE courses
 -- SET nbr_inscrits = nbr_inscrits + 1
 -- WHERE id = 1;
 
+-- SELECT id, titre, nbr_inscrits FROM courses WHERE id = 1;
 
 -- US 12
 
--- SELECT id, titre, prix, categorie_id FROM courses WHERE categorie_id = 1;
+
 
 -- UPDATE courses
 -- SET prix = ROUND(prix * 0.80, 2)
 -- WHERE categorie_id = 1;
 
+-- SELECT id, titre, prix, categorie_id FROM courses WHERE categorie_id = 1;
+
 
 -- -- US 13 
--- SELECT id, titre FROM courses WHERE id = 26;
 
 -- DELETE FROM courses
 -- WHERE id = 26;
+
+-- SELECT id, titre FROM courses WHERE id = 26;
 
