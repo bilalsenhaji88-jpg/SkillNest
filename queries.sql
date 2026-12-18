@@ -41,6 +41,24 @@ USE skillnest;
 
 
 
+--US:20
+-- SELECT
+--     COUNT(CASE WHEN etat = 'publie' THEN 1 END) AS cours_publies,
+--     ROUND(AVG(CASE WHEN prix > 0 THEN prix END), 2) AS prix_moyen,
+--     MAX(prix) AS prix_max,
+--     MIN(prix) AS prix_min,
+--     SUM(nbr_inscrits) AS total_inscrits,
+--     SUM(prix * nbr_inscrits) AS chiffre_affaires
+-- FROM courses;
+
+
+
+--US:21
+
+
+
+
+
 
 
 
