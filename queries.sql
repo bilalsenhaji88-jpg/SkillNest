@@ -56,6 +56,33 @@ USE skillnest;
 --US:21
 
 
+-- -- A. 
+-- SELECT
+--     niveau,
+--     COUNT(*) AS total_cours
+-- FROM courses
+-- GROUP BY niveau;
+
+
+-- -- B.
+-- SELECT
+--     formateur,
+--     SUM(nbr_inscrits) AS total_inscrits
+-- FROM courses
+-- GROUP BY formateur
+-- ORDER BY total_inscrits DESC;
+
+
+-- -- C.
+
+-- SELECT
+--     formateur,
+--     COUNT(*) AS total_cours
+-- FROM courses
+-- WHERE etat = 'publie'
+-- GROUP BY formateur
+-- HAVING COUNT(*) >= 3;
+
 
 
 
